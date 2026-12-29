@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf8><style>body{margin:0;background:#000}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+<script type="module">
+import {FPS,W,H,out} from "/engine/kit.js";
+document.body.append(out);window.CUES=await(await fetch("/cues.json")).json();const make=(await import("/film.js")).default,draw=make();
+window.draw=f=>{draw(f/FPS,Math.floor(f/2)*2/FPS,f);return out.toDataURL("image/jpeg",.93)};window.ready=1;
+</script>
